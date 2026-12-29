@@ -1,4 +1,39 @@
 {
+  "mdtDmr": {
+    "hero": {
+      "eyebrow": "Projet tutoré de master · matière programmable",
+      "fullTitle": "Multimodal Digital Twin for Distributed Modular Robot",
+      "summary": "Un projet autour de la matière programmable, de robots modulaires et de leur simulation synchronisée dans VisibleSim.",
+      "status": "En cours"
+    },
+    "diagram": {
+      "label": "Jumeau numérique composé d'une simulation et d'un robot modulaire physique synchronisés",
+      "simulatorLabel": "Simulation",
+      "simulatorDetail": "Robot virtuel · VisibleSim",
+      "robotLabel": "Système physique",
+      "robot": "Robot modulaire",
+      "robotDetail": "Modules distribués",
+      "sync": "synchronisés",
+      "caption": "La simulation et le robot physique synchronisés forment le jumeau numérique du projet."
+    },
+    "problem": {
+      "kicker": "Le défi",
+      "title": "Comprendre ce qui se passe dans le robot",
+      "description": "Quand un problème survient, le robot peut être difficile à inspecter. Le projet a besoin d'un moyen de suivre son comportement et de faciliter l'analyse des erreurs."
+    },
+    "system": {
+      "kicker": "Le système",
+      "title": "Un robot physique et sa simulation",
+      "description": "L'équipe peut synchroniser les robots modulaires avec une simulation dans VisibleSim. Ensemble, les systèmes virtuel et physique forment un jumeau numérique qui offre deux points de vue sur le même comportement."
+    },
+    "contribution": {
+      "kicker": "Ma contribution",
+      "title": "Créer un système de débogage et de traçage",
+      "description": "Ma mission est de développer un système de débogage et de traçage pour le robot. L'objectif est de mieux suivre son comportement et de donner à l'équipe davantage d'informations pour analyser les problèmes.",
+      "statusNote": "Le travail est en cours ; j'ajouterai des détails à mesure que le système prendra forme."
+    },
+    "backToWork": "Retour à mes projets"
+  },
   "pluto": {
     "hero": {
       "eyebrow": "Projet hardware personnel",

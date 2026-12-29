@@ -1,9 +1,14 @@
 {
   "panel": {
-    "role": "French master's student in the Internet of Things",
+    "role": "IoT master's student",
     "focus": "Open-source software · IoT · custom hardware"
   },
   "body": {
+    "currentProject": {
+      "label": "Current master's project",
+      "description": "I’m developing a system to trace robot behavior and investigate failures.",
+      "linkLabel": "Project overview"
+    },
     "downloadCV": "Download my CV",
     "internship": {
       "title": "INTERNSHIP",
@@ -19,7 +24,8 @@
     "viewProject": "View project",
     "viewAllProjects": "View all projects",
     "exploreWork": "Explore my work",
-    "featuredProject": "Selected project"
+    "featuredProject": "Selected project",
+    "projectFocus": "Project focus"
   },
   "internship": {
     "ani": {
@@ -50,6 +56,11 @@
     }
   },
   "projects": {
+    "mdtDmr": {
+      "description": "A programmable matter project connecting modular robots with VisibleSim. I’m developing a debug and tracing system to investigate robot behavior.",
+      "programmableMatter": "Programmable matter",
+      "debugTracing": "Debugging and tracing"
+    },
     "sagittarius": {
       "description": "A private, model-agnostic assistant for the work you do evert day. Run your own models. Own your context.",
       "status": "In Development"

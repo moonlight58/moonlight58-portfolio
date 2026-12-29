@@ -1,4 +1,39 @@
 {
+  "mdtDmr": {
+    "hero": {
+      "eyebrow": "Master's tutored project · programmable matter",
+      "fullTitle": "Multimodal Digital Twin for Distributed Modular Robot",
+      "summary": "A project exploring programmable matter through modular robots and their synchronized simulation in VisibleSim.",
+      "status": "In progress"
+    },
+    "diagram": {
+      "label": "Digital twin made up of a simulation and a physical modular robot, kept in sync",
+      "simulatorLabel": "Simulation",
+      "simulatorDetail": "Virtual robot · VisibleSim",
+      "robotLabel": "Physical system",
+      "robot": "Modular robot",
+      "robotDetail": "Distributed modules",
+      "sync": "kept in sync",
+      "caption": "The synchronized simulation and physical robot form the project's digital twin."
+    },
+    "problem": {
+      "kicker": "The challenge",
+      "title": "Understanding what happens inside the robot",
+      "description": "When something goes wrong, the robot can be difficult to inspect. The project needs a way to follow its behavior and make faults easier to investigate."
+    },
+    "system": {
+      "kicker": "The setup",
+      "title": "A physical robot and its simulation",
+      "description": "The team can synchronize the modular robots with a simulation in VisibleSim. Together, the virtual and physical systems form a digital twin that gives the project two views of the same behavior."
+    },
+    "contribution": {
+      "kicker": "My contribution",
+      "title": "Building a debug and tracing system",
+      "description": "My task is to develop a debugging and tracing system for the robot. The aim is to make behavior easier to follow and give the team more information when investigating a problem.",
+      "statusNote": "This work is in progress; I’ll add implementation details as the system takes shape."
+    },
+    "backToWork": "Back to my work"
+  },
   "pluto": {
     "hero": {
       "eyebrow": "Personal hardware project",
