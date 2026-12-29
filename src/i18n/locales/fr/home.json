@@ -1,9 +1,14 @@
 {
   "panel": {
-    "role": "Étudiant en Master d'Internet of Things",
+    "role": "Étudiant en master IoT",
     "focus": "Logiciels open-source · IoT · matériel sur mesure"
   },
   "body": {
+    "currentProject": {
+      "label": "Projet tutoré de master",
+      "description": "Je développe un système pour tracer le comportement des robots et analyser les problèmes.",
+      "linkLabel": "Présentation du projet"
+    },
     "downloadCV": "Téléchargez mon CV",
     "internship": {
       "title": "STAGES",
@@ -12,14 +17,15 @@
     "school": {
       "title": "ÉTUDES"
     },
-    "student": "Je conçois des logiciels open-source et des objets connectés, des outils en ligne de commande au matériel sur mesure.",
+    "student": "Je conçois des logiciels open source et des objets connectés, des outils en ligne de commande au matériel sur mesure.",
     "description": "Mon objectif est de réaliser des projets qui sont utiles à tous et pour tous",
     "projects": "Mes projets",
     "why_desc": "Ce site est développé dans le cadre de mon projet de Portfolio durant les trois années du BUT. Il sera continuellement mis à jour pour refléter mes projets académiques et personnels.",
     "viewProject": "Voir le projet",
     "viewAllProjects": "Voir tous les projets",
     "exploreWork": "Découvrir mes projets",
-    "featuredProject": "Projet à la une"
+    "featuredProject": "Projet à la une",
+    "projectFocus": "Axes du projet"
   },
   "internship": {
     "ani": {
@@ -50,6 +56,11 @@
     }
   },
   "projects": {
+    "mdtDmr": {
+      "description": "Un projet de matière programmable reliant des robots modulaires à VisibleSim. Je développe un système de débogage et de traçage pour analyser leur comportement.",
+      "programmableMatter": "Matière programmable",
+      "debugTracing": "Débogage et traçage"
+    },
     "sagittarius": {
       "description": "Un assistant privé, indépendant du modèle, pour le travail que vous effectuez chaque jour. Exécutez vos propres modèles. Maîtrisez votre contexte.",
       "status": "En Développement"

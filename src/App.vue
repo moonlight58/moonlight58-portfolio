@@ -27,7 +27,7 @@ import Footer from '@/components/Footer.vue'
   --text-3: #5f5751;
   --border: rgba(28, 25, 23, 0.1);
   --border-mid: rgba(28, 25, 23, 0.18);
-  --accent: #c2693a;
+  --accent: #a84f28;
   --accent-light: #f5e8e0;
   --radius-sm: 3px;
   --radius-md: 6px;
@@ -55,6 +55,7 @@ import Footer from '@/components/Footer.vue'
   font-family: var(--font-sans);
   font-size: 16px;
   line-height: 1.65;
+  font-variant-numeric: tabular-nums;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -71,7 +72,7 @@ import Footer from '@/components/Footer.vue'
   --text-3: #aaa198;
   --border: rgba(244, 241, 236, 0.1);
   --border-mid: rgba(244, 241, 236, 0.2);
-  --accent: #db8a59;
+  --accent: #dc8b5e;
   --accent-light: rgba(219, 138, 89, 0.16);
 
   --success: #6fc593;
@@ -150,13 +151,13 @@ button {
 }
 
 .btn--primary {
-  background: var(--text);
+  background: var(--accent);
   color: var(--bg);
-  border-color: var(--text);
+  border-color: var(--accent);
 }
 .btn--primary:hover {
-  background: var(--accent);
-  border-color: var(--accent);
+  background: var(--text);
+  border-color: var(--text);
   transform: translateY(-1px);
 }
 

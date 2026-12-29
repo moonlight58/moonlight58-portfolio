@@ -7,6 +7,14 @@
           <p class="hero__eyebrow">{{ $t('home.panel.role') }}</p>
           <h1 class="hero__name" id="hero-name">Gaël Röthlin</h1>
           <p class="hero__bio">{{ $t('home.body.student') }}</p>
+          <section class="hero-project" aria-labelledby="hero-project-name">
+            <p class="hero-project__label">{{ $t('home.body.currentProject.label') }}</p>
+            <h2 class="hero-project__name" id="hero-project-name">MDT-DMR</h2>
+            <p class="hero-project__desc">{{ $t('home.body.currentProject.description') }}</p>
+            <RouterLink to="/mdt-dmr" class="hero-project__link">
+              {{ $t('home.body.currentProject.linkLabel') }} <ArrowIcon direction="right" />
+            </RouterLink>
+          </section>
           <div class="hero__actions">
             <a href="#work" class="btn btn--primary">{{ $t('home.body.exploreWork') }} <ArrowIcon direction="right" /></a>
             <a
@@ -56,13 +64,16 @@
             :class="{ 'project--featured': i === 0 }"
           >
             <div class="project__image-wrap">
-              <img :src="project.image" :alt="project.name" class="project__image" loading="lazy" />
+              <DigitalTwinDiagram v-if="project.type === 'mdtDmr'" compact />
+              <img v-else :src="project.image" :alt="project.name" class="project__image" loading="lazy" />
             </div>
             <div class="project__body">
-              <p v-if="i === 0" class="project__eyebrow">{{ $t('home.body.featuredProject') }}</p>
+              <p v-if="i === 0" class="project__eyebrow">
+                {{ project.type === 'mdtDmr' ? $t('home.body.currentProject.label') : $t('home.body.featuredProject') }}
+              </p>
               <h3 class="project__name">{{ project.name }}</h3>
               <p class="project__desc">{{ project.description }}</p>
-              <ul class="project__tech" aria-label="Technologies used">
+              <ul class="project__tech" :aria-label="$t('home.body.projectFocus')">
                 <li v-for="t in project.tech" :key="t">{{ t }}</li>
               </ul>
               <!-- redirect to project page and not modal because deprecated -->
@@ -266,6 +277,7 @@ import { useI18n } from 'vue-i18n'
 import plutoProjectImage from '@/assets/projects/pluto/pluto-final-2.jpg'
 import sagittariusProjectImage from '@/assets/projects/sagittarius/sagittarius-cover.png'
 import spotcliProjectImage from '@/assets/projects/spotcli/spotcli-banner.png'
+import DigitalTwinDiagram from '@/components/DigitalTwinDiagram.vue'
 import { email, mailto } from '@/utils/contact'
 import { ref, computed, onBeforeUnmount, nextTick, watch } from 'vue'
 
@@ -340,6 +352,16 @@ onBeforeUnmount(() => {
 
 // ── Data ───────────────────────────────────────────────────────────────────
 const projects = computed(() => [
+  {
+    name: 'MDT-DMR',
+    type: 'mdtDmr',
+    description: t('home.projects.mdtDmr.description'),
+    tech: [
+      'VisibleSim',
+      t('home.projects.mdtDmr.programmableMatter'),
+      t('home.projects.mdtDmr.debugTracing'),
+    ],
+  },
   {
     name: 'Pluto',
     image: plutoProjectImage,
@@ -540,7 +562,54 @@ const skillCategories = computed(() => [
   line-height: 1.75;
   color: var(--text-2);
   max-width: 440px;
-  margin-bottom: 36px;
+  margin-bottom: 24px;
+}
+
+.hero-project {
+  max-width: 460px;
+  padding-left: 16px;
+  border-left: 2px solid var(--accent);
+  margin-bottom: 32px;
+}
+
+.hero-project__label {
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.07em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.hero-project__name {
+  color: var(--text);
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.35;
+  margin-bottom: 4px;
+}
+
+.hero-project__desc {
+  color: var(--text-2);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.hero-project__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 10px;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.hero-project__link:hover {
+  color: var(--accent);
 }
 
 .hero__actions {
