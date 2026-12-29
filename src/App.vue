@@ -1,13 +1,18 @@
 <script setup>
+import { computed } from 'vue'
+import { useRoute } from 'vue-router'
 import NavBar from '@/components/NavBar.vue'
 import Footer from '@/components/Footer.vue'
+
+const route = useRoute()
+const showSiteChrome = computed(() => route.name !== 'TreeScene')
 </script>
 
 <template>
   <div class="portfolio">
-    <NavBar />
+    <NavBar v-if="showSiteChrome" />
     <router-view />
-    <Footer />
+    <Footer v-if="showSiteChrome" />
   </div>
 </template>
 
