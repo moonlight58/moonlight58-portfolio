@@ -2,9 +2,6 @@
   <main class="guide-page">
     <article class="guide">
       <header class="guide__header">
-        <RouterLink :to="{ path: '/', hash: '#work' }" class="guide__back">
-          <ArrowIcon direction="left" /> {{ $t('common.back') }}
-        </RouterLink>
         <p class="guide__eyebrow">TreeScene · Documentation</p>
         <h1>TreeScene User Guide</h1>
         <p class="guide__byline">Author: Gaël RÖTHLIN - M1 IoT</p>
@@ -179,8 +176,6 @@ import invalidFileImage from '@/assets/tree-scene-media/invalid-file.png'
 }
 
 .guide__header { padding-bottom: 0; border: 0; }
-.guide__back { display: inline-flex; align-items: center; gap: 8px; color: #526170; }
-.guide__back:hover { color: #145a9e; }
 .guide__eyebrow { display: none; }
 .guide h1, .guide h2, .guide h3 { color: #152b42; line-height: 1.2; }
 .guide h1 { margin: 1.5rem 0 0; font-size: 2.4rem; font-weight: 700; }
